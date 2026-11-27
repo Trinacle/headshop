@@ -67,10 +67,10 @@
       "name": "Home Promo Panel",
       "settings": {
         "show_overlay": true,
-        "line1": "Save 15%",
-        "line1_size": 76,
+        "line1": "Extra 15% Off",
+        "line1_size": 56,
         "line1_spacing": 0,
-        "line2": "Early Black Friday",
+        "line2": "Black Friday SALE",
         "line2_size": 32,
         "line2_spacing": -10,
         "line3": "Use Code",
