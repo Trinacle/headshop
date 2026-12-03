@@ -17,15 +17,15 @@
         "announcement_UH8cjN": {
           "type": "announcement",
           "settings": {
-            "richtext": "<p>CYBER MONDAY SALE &nbsp;🔥 Up to 60% Off Sitewide</p>",
+            "richtext": "<p>LAST CHANCE TO SAVE &nbsp;🔥 Up to 55% Off Sitewide</p>",
             "richtext_mobile": "<p>CYBER MONDAY SALE &nbsp;🔥 Up to 60% Off Sitewide</p>"
           }
         },
         "announcement_W39rtU": {
           "type": "announcement",
           "settings": {
-            "richtext": "<p>🎁 Cyber Monday Sale Extra 20% Off When You Spend $100+<br/><br/></p>",
-            "richtext_mobile": "<p>🎁 Cyber Monday Sale Extra 20% Off &nbsp;When You Spend $100+</p>"
+            "richtext": "<p>🎁 &nbsp;Extra 20% Off &nbsp;When You Spend $100+</p>",
+            "richtext_mobile": "<p>🎁 &nbsp;Extra 20% Off &nbsp;When You Spend $100+</p>"
           }
         },
         "announcement_kheR6H": {
