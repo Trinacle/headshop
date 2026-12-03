@@ -36,12 +36,6 @@
           "type": "price",
           "settings": {}
         },
-        "text_qxyqY6": {
-          "type": "text",
-          "settings": {
-            "text": "🎁  Extra 20% Off When You Spend $100+"
-          }
-        },
         "appstle_subscription_appstle_subscription_product_page_widget_iagWJn": {
           "type": "shopify://apps/appstle-subscription/blocks/appstle-subscription-product-page-widget/fe257d39-6f88-4f35-ab08-bd437e3aa94e",
           "settings": {}
@@ -59,13 +53,6 @@
           "settings": {
             "icon": "package",
             "text": "Free Shipping Over $100"
-          }
-        },
-        "sales_point_6b6x6X": {
-          "type": "sales_point",
-          "settings": {
-            "icon": "ribbon",
-            "text": "Save 15% More Use Code “BF2026”"
           }
         },
         "sales_point_njETMR": {
@@ -109,11 +96,9 @@
         "judgeme_preview_badge_product_page_666b033e",
         "variant_picker",
         "price",
-        "text_qxyqY6",
         "appstle_subscription_appstle_subscription_product_page_widget_iagWJn",
         "buy_buttons",
         "sales_point",
-        "sales_point_6b6x6X",
         "sales_point_njETMR",
         "sales_point_RTrrhr",
         "sales_point3",
