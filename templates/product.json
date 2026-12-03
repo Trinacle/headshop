@@ -36,6 +36,12 @@
           "type": "price",
           "settings": {}
         },
+        "text_iGhtEH": {
+          "type": "text",
+          "settings": {
+            "text": "🎅 Save 15% On Most Products Use Code \"Santa\""
+          }
+        },
         "appstle_subscription_appstle_subscription_product_page_widget_iagWJn": {
           "type": "shopify://apps/appstle-subscription/blocks/appstle-subscription-product-page-widget/fe257d39-6f88-4f35-ab08-bd437e3aa94e",
           "settings": {}
@@ -96,6 +102,7 @@
         "judgeme_preview_badge_product_page_666b033e",
         "variant_picker",
         "price",
+        "text_iGhtEH",
         "appstle_subscription_appstle_subscription_product_page_widget_iagWJn",
         "buy_buttons",
         "sales_point",
