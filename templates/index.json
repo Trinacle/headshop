@@ -23,6 +23,17 @@
             "logo_url": ""
           }
         },
+        "panel_mMQ4Gd": {
+          "type": "panel",
+          "settings": {
+            "image": "shopify://shop_images/focus.v_1792184508_4009455837684416436_5583224390.mp4_snapshot_00.13.864.jpg",
+            "image_alt": "",
+            "logo_alt": "",
+            "product": "focus-v-carta-3-portable-dab-rig-kit-w-hot-knife-3700mah",
+            "custom_url": "",
+            "logo_url": ""
+          }
+        },
         "panel_gdgKzn": {
           "type": "panel",
           "settings": {
@@ -44,33 +55,22 @@
             "custom_url": "",
             "logo_url": ""
           }
-        },
-        "panel_mMQ4Gd": {
-          "type": "panel",
-          "settings": {
-            "image": "shopify://shop_images/focus.v_1792184508_4009455837684416436_5583224390.mp4_snapshot_00.13.864.jpg",
-            "image_alt": "",
-            "logo_alt": "",
-            "product": "focus-v-carta-3-portable-dab-rig-kit-w-hot-knife-3700mah",
-            "custom_url": "",
-            "logo_url": ""
-          }
         }
       },
       "block_order": [
         "panel_AWNqdX",
+        "panel_mMQ4Gd",
         "panel_gdgKzn",
-        "panel_yz96Ja",
-        "panel_mMQ4Gd"
+        "panel_yz96Ja"
       ],
       "name": "Home Promo Panel",
       "settings": {
         "show_overlay": true,
-        "line1": "New Years Flash Sale",
+        "line1": "Flash Sale",
         "line1_size": 56,
         "line1_spacing": 0,
         "line2": "Save 20%",
-        "line2_size": 64,
+        "line2_size": 60,
         "line2_spacing": -10,
         "line3": "Use Code",
         "coupon_code": "NEWYEARS",
@@ -91,9 +91,9 @@
         "overlay_text_color": "#ffffff",
         "overlay_accent_color": "#e0522b",
         "logo_bg": "#000000",
-        "line1_size_m": 36,
+        "line1_size_m": 27,
         "line1_spacing_m": 0,
-        "line2_size_m": 23,
+        "line2_size_m": 37,
         "line2_spacing_m": -2,
         "line3_size_m": 23,
         "line3_spacing_m": -2,
