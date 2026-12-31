@@ -26,21 +26,10 @@
         "panel_gdgKzn": {
           "type": "panel",
           "settings": {
-            "image": "shopify://shop_images/puffcohq_1783618409_3937598843449038572_7307704406.jpg",
+            "image": "shopify://shop_images/Girl_smoking_pipe_at_party_ce6e9123_2K.jpg",
             "image_alt": "",
             "logo_alt": "",
-            "product": "puffco-peak-pro-3dxl-chamber-erig-1700mah-le-plasma",
-            "custom_url": "",
-            "logo_url": ""
-          }
-        },
-        "panel_mMQ4Gd": {
-          "type": "panel",
-          "settings": {
-            "image": "shopify://shop_images/focus.v_1792184508_4009455837684416436_5583224390.mp4_snapshot_00.13.864.jpg",
-            "image_alt": "",
-            "logo_alt": "",
-            "product": "focus-v-carta-3-portable-dab-rig-kit-w-hot-knife-3700mah",
+            "product": "bol-1",
             "custom_url": "",
             "logo_url": ""
           }
@@ -55,13 +44,24 @@
             "custom_url": "",
             "logo_url": ""
           }
+        },
+        "panel_mMQ4Gd": {
+          "type": "panel",
+          "settings": {
+            "image": "shopify://shop_images/focus.v_1792184508_4009455837684416436_5583224390.mp4_snapshot_00.13.864.jpg",
+            "image_alt": "",
+            "logo_alt": "",
+            "product": "focus-v-carta-3-portable-dab-rig-kit-w-hot-knife-3700mah",
+            "custom_url": "",
+            "logo_url": ""
+          }
         }
       },
       "block_order": [
         "panel_AWNqdX",
         "panel_gdgKzn",
-        "panel_mMQ4Gd",
-        "panel_yz96Ja"
+        "panel_yz96Ja",
+        "panel_mMQ4Gd"
       ],
       "name": "Home Promo Panel",
       "settings": {
